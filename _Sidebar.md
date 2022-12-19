@@ -10,7 +10,7 @@ This site was built using [GitHub Pages](https://pages.github.com/).
   <summary>Click me</summary>
   
   ### Heading
-  1. Foo
+  1. [Foo] (https://pages.github.com/)
   2. Bar
      * Baz
      * Qux
