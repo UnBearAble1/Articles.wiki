@@ -7,7 +7,7 @@ This site was built using [GitHub Pages](https://pages.github.com/).
 <details>
   <summary>Click me</summary>
   
-  ### Heading
+  ### [Heading](https://pages.github.com/)
   1. [Foo](https://pages.github.com/)
   2. Bar
      * Baz
